@@ -28,6 +28,14 @@ Customize WooCommerce billing, shipping, and order checkout fields: rename label
 | Show custom fields in Order & Invoice Emails | — | Yes |
 | Priority Support | — | Yes |
 
+---
+
+## 📸 Admin Preview
+
+<p align="center">
+  <img src="assets/screenshot-1.png" alt="ForgeHub Smart Checkout Field Editor WordPress Admin Settings" width="100%" />
+</p>
+
 ## Installation
 
 1. Download the latest `forgehub-checkout-fields-free.zip` from [GitHub Releases](https://github.com/WpForgeHub/forgehub-checkout-fields/releases).
@@ -38,3 +46,11 @@ Customize WooCommerce billing, shipping, and order checkout fields: rename label
 
 - Product Page & Pro: https://wpforgehub.com/product/checkout-fields/
 - Support: support@wpforgehub.com
+
+---
+
+## 🔗 Links & Resources
+
+- **Plugin Page:** [https://wpforgehub.com/product/checkout-fields/](https://wpforgehub.com/product/checkout-fields/)
+- **Documentation & Help:** [wpforgehub.com/docs](https://wpforgehub.com/docs/)
+- **More Free WordPress Plugins:** [wpforgehub.com](https://wpforgehub.com/#products)
